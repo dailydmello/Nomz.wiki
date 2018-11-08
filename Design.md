@@ -10,22 +10,20 @@ User will open the app and swipe left(yes), and right(no) on pictures of food. U
 # Technical
 ## Models
 * `Food` Core Data Model
-  * 'restaurantName: String'
-  * foodImage: UIImage
-  * restaurantLocation: String
+  * `restaurantName: String`
+  * `foodImage: UIImage`
+  * `restaurantLocation: String`
 
 ## Views
 Swipe Left and Right Implementation
-* FoodTableViewCell subclass of UITableViewCell to display food image and restaurant details ​
+* `FoodTableViewCell` subclass of `UITableViewCell` to display food image and restaurant details ​
 ​
 ## Controllers
-[What controllers will we need? What will they do?]
-
-* UITabBarController house the two table view controllers
-* FoodFilterViewController lets you input radius
-* SwipeFoodViewController display images of food from nearby restaurants
-* FoodWishListTableViewController display list of saved food pictures and associated restaurants in user wish list
-* DetailedRestaurantViewController display restaurant details such as name, poster image, etc. User can add/remove movie from food wish list.
+* `UITabBarController` house the two table view controllers
+* `FoodFilterViewController` lets you input radius
+* `SwipeFoodViewController` display images of food from nearby restaurants
+* `FoodWishListTableViewController` display list of saved food pictures and associated restaurants in user wish list
+* `DetailedRestaurantViewController` display restaurant details such as name, poster image, etc. User can add/remove movie from food wish list.
 ​
 ## Other
 * NetworkingLayer AlamoFire to interface with yelp API and convert data into models
@@ -33,25 +31,25 @@ Swipe Left and Right Implementation
 * ImageLayer download and cache url images using Kingfisher ​
 ​
 # Weekly Milestone
-## Week 4 - Usable Build
+## Week 1 - Usable Build
 * Set up Storyboard
 * * UITabBarController
 * * Two View Controllers
-* Layout MovieTableViewCell
-* Implement Food model
-* Implement NetworkingLayer
-* Implement FoodFilterViewController
-* Implement SwipeFoodViewController
-* Implement FoodWishListTableViewController
-* Implement DetailedRestaurantViewController
+* Layout `FoodTableViewCell`
+* Implement `Food` model
+* Implement `NetworkingLayer`
+* Implement `FoodFilterViewController`
+* Implement `SwipeFoodViewController`
+* Implement `FoodWishListTableViewController`
+* Implement `DetailedRestaurantViewController`
 
-## Week 5 - Finish Features
+## Week 2 - Finish Features
 [List of tasks to complete the implementation of features]
 * Implement PersistenceLayer
-* Implement FoodWishListTableViewController
-* Implement DetailedRestaurantViewController
+* Implement `FoodWishListTableViewController`
+* Implement `DetailedRestaurantViewController`
 
-## Week 6 - Polish
+## Week 3 - Polish
 * Finalize layout and design for View Controllers
 * Push to App store
 * App Description
