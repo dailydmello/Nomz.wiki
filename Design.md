@@ -9,8 +9,8 @@ User will open the app and swipe left(yes), and right(no) on pictures of food. U
 ​
 # Technical
 ## Models
-* Food Core Data Model
-  * restaurantName: String
+* `Food` Core Data Model
+  * 'restaurantName: String'
   * foodImage: UIImage
   * restaurantLocation: String
 
