@@ -23,7 +23,7 @@ Swipe Left and Right Implementation
 * `FoodFilterViewController` lets you input radius
 * `SwipeFoodViewController` display images of food from nearby restaurants
 * `FoodWishListTableViewController` display list of saved food pictures and associated restaurants in user wish list
-* `DetailedRestaurantViewController` display restaurant details such as name, poster image, etc. User can add/remove movie from food wish list.
+* `DetailedRestaurantViewController` display restaurant details such as name, poster image, etc. User can add/remove restaurants from food wish list.
 ​
 ## Other
 * NetworkingLayer AlamoFire to interface with yelp API and convert data into models
